@@ -1,1 +1,9 @@
-Welcome to the NET-150 wiki!
+# Ellie's Tech Journal
+## Course Journals
+* [[NET150]]
+
+***
+
+# Topics
+
+* [[Example Topic]]
