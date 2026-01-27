@@ -1,0 +1,1 @@
+For this lab, we created a virtual environment to simulate how computers are connected over a network using the Packet Tracer software. After we deployed the virtual workstations and connected them using the proper cabling, all that was needed was to open a command prompt on one machine in order to try and ping another machine on the same network.
