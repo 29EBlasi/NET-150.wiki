@@ -1,4 +1,4 @@
 # Ellie's Tech Journal
 # Topics
 
-* [[Example Topic]]
+* [[Packet Tracer and Deploying/Pinging Devices]]
