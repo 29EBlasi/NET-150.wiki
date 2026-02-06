@@ -2,3 +2,6 @@
 # Topics
 
 * [[Packet Tracer and Deploying/Pinging Devices]]
+* [[Observing LAN Activity]]
+* [[ARP Observation]]
+* [[Exploring Broadcast Domain]]
