@@ -1,5 +1,5 @@
 # Ellie's Tech Journal
-## Topics
+### Topics
 
 * [[Packet Tracer and Deploying/Pinging Devices]]
 * [[Observing LAN Activity]]
